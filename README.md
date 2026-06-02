@@ -176,13 +176,27 @@ pytest
 black src/ tests/
 
 # Build Windows executable
-python scripts/build_windows.py
+python scripts/build_all.py
 ```
+
+## Repository structure
+
+- `src/geo_photo/` — package source code (GUI, CLI, core logic, models, utils)
+- `docs/` — user and developer documentation
+- `tests/` — unit tests for core functionality
+- `scripts/` — build automation and packaging helpers
+- `resources/` — static assets and icon reference
+- `README.md` — main project overview and usage guide
+- `LICENSE` — open source terms
+
+## Initial commit note
+
+This repository was initialized with a first commit containing the full project structure, documentation updates, and source files for the Geo-Photo Organizer application.
 
 ## Building Windows .exe
 
 ```bash
-python scripts/build_windows.py
+python scripts/build_all.py
 ```
 
 This creates a single-file Windows executable in the `dist/` folder (no Python installation required).
